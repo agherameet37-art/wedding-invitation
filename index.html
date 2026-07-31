@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ananya & Arjun — A Royal Union | 12.12.2026</title>
+<meta name="description" content="Join Ananya Sharma & Arjun Patel in celebrating their royal Indian wedding. Events, gallery, RSVP and more — 12th December 2026, Udaipur.">
+<meta name="theme-color" content="#5C0E1F">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Ananya & Arjun — A Royal Union">
+<meta property="og:description" content="You are lovingly invited to celebrate our wedding — 12th December 2026, Udaipur.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Cinzel+Decorative:wght@400;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading-active">
+
+<!-- ================= NOISE / GRAIN OVERLAY ================= -->
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- ================= CUSTOM CURSOR (desktop only) ================= -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ================= LOADING SCREEN ================= -->
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader-inner">
+    <svg class="loader-monogram" viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="mono-ring" cx="100" cy="100" r="92"/>
+      <text x="100" y="118" text-anchor="middle" class="mono-letters">A&amp;A</text>
+    </svg>
+    <p class="loader-label">Sharma &nbsp;·&nbsp; Patel</p>
+    <div class="loader-bar"><span id="loaderProgress"></span></div>
+    <button class="loader-music" id="loaderMusicHint" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+      <span>Preparing your invitation</span>
+    </button>
+  </div>
+</div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+<!-- ================= FLOATING UI ================= -->
+<div class="floating-ui">
+  <button class="fab music-fab" id="musicToggle" aria-label="Play background music" aria-pressed="false">
+    <svg class="icon-play" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7L8 5z" fill="currentColor"/></svg>
+    <svg class="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="none" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+    <span class="fab-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <button class="fab theme-fab" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false">
+    <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" hidden><path d="M20 14.5A8.5 8.5 0 119.5 4a7 7 0 0010.5 10.5z" stroke="currentColor" stroke-width="1.5" fill="currentColor"/></svg>
+  </button>
+</div>
+
+<a href="https://wa.me/919999999999?text=Hello!%20I%20have%20a%20question%20about%20Ananya%20%26%20Arjun's%20wedding." class="fab whatsapp-fab" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.7.44 3.35 1.28 4.8L2 22l5.42-1.42a9.9 9.9 0 004.62 1.17h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15h-.01a8.2 8.2 0 01-4.2-1.15l-.3-.18-3.12.82.84-3.04-.2-.31a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.24 8.26-8.24a8.2 8.2 0 015.83 2.42 8.18 8.18 0 012.42 5.83c0 4.55-3.7 8.24-8.26 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.24-.4.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.4 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+</a>
+
+<button class="fab back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- ================= AMBIENT PETALS / CANVAS ================= -->
+<canvas id="petalsCanvas" class="petals-canvas" aria-hidden="true"></canvas>
+<canvas id="fireworksCanvas" class="fireworks-canvas" aria-hidden="true"></canvas>
+
+<audio id="bgMusic" loop preload="none">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8e70c3fdb.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ================= NAV DOTS ================= -->
+<nav class="section-nav" aria-label="Section navigation">
+  <ul>
+    <li><a href="#hero" class="nav-dot active" data-label="Home"></a></li>
+    <li><a href="#story" class="nav-dot" data-label="Our Story"></a></li>
+    <li><a href="#events" class="nav-dot" data-label="Events"></a></li>
+    <li><a href="#gallery" class="nav-dot" data-label="Gallery"></a></li>
+    <li><a href="#family" class="nav-dot" data-label="Family"></a></li>
+    <li><a href="#venue" class="nav-dot" data-label="Venue"></a></li>
+    <li><a href="#rsvp" class="nav-dot" data-label="RSVP"></a></li>
+    <li><a href="#blessings" class="nav-dot" data-label="Blessings"></a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-gradient"></div>
+    <svg class="hero-jaali" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="jaaliPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+          <path d="M20 2 L38 20 L20 38 L2 20 Z" fill="none" stroke="currentColor" stroke-width="0.6"/>
+          <circle cx="20" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="0.6"/>
+        </pattern>
+      </defs>
+      <rect width="400" height="400" fill="url(#jaaliPattern)"/>
+    </svg>
+    <div class="hero-arch"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow reveal-up">With the blessings of our families</p>
+    <h1 class="hero-title">
+      <span class="reveal-up" style="--d:0.05s">Ananya</span>
+      <span class="hero-amp reveal-up" style="--d:0.15s" aria-hidden="true">&amp;</span>
+      <span class="reveal-up" style="--d:0.25s">Arjun</span>
+    </h1>
+    <p class="hero-tagline reveal-up" style="--d:0.35s">are becoming one — you're invited to witness our forever</p>
+
+    <div class="hero-date reveal-up" style="--d:0.45s">
+      <span>Saturday</span><i class="dot"></i><span>12th December 2026</span><i class="dot"></i><span>Udaipur, Rajasthan</span>
+    </div>
+
+    <div class="countdown reveal-up" style="--d:0.55s" id="countdown" aria-label="Countdown to wedding">
+      <div class="cd-box"><span class="cd-num" data-unit="days">00</span><span class="cd-label">Days</span></div>
+      <div class="cd-box"><span class="cd-num" data-unit="hours">00</span><span class="cd-label">Hours</span></div>
+      <div class="cd-box"><span class="cd-num" data-unit="minutes">00</span><span class="cd-label">Minutes</span></div>
+      <div class="cd-box"><span class="cd-num" data-unit="seconds">00</span><span class="cd-label">Seconds</span></div>
+    </div>
+
+    <div class="hero-ctas reveal-up" style="--d:0.65s">
+      <a href="#rsvp" class="btn btn-primary">You're Invited — RSVP</a>
+      <a href="#story" class="btn btn-ghost">Our Story ↓</a>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true"><span></span>Scroll</div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= LOVE STORY ================= -->
+<section id="story" class="section story-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">Chapter One</p>
+    <h2>Our Story</h2>
+    <p class="section-sub">Every love story is beautiful, but ours is our favourite.</p>
+  </header>
+
+  <div class="timeline">
+    <div class="timeline-line" aria-hidden="true"></div>
+
+    <article class="tl-item reveal-on-scroll">
+      <div class="tl-card">
+        <span class="tl-icon">🎓</span>
+        <p class="tl-date">August 2019 · Delhi University</p>
+        <h3>How We Met</h3>
+        <p>Two strangers, one over-crowded library, and a single copy of the textbook they both needed. Ananya refused to share her highlighter. Arjun refused to leave. Four years of friendship followed before either admitted anything more.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal-on-scroll">
+      <div class="tl-card">
+        <span class="tl-icon">☕</span>
+        <p class="tl-date">February 2021 · A Rainy Tuesday</p>
+        <h3>The First "Date" That Wasn't</h3>
+        <p>It was "just coffee, as friends." Three hours, two refills and one missed train later, Arjun walked four kilometres home in the rain because he'd insisted Ananya take the last auto-rickshaw.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal-on-scroll">
+      <div class="tl-card">
+        <span class="tl-icon">😂</span>
+        <p class="tl-date">June 2023 · Goa, Badly Planned</p>
+        <h3>The Funniest Memory</h3>
+        <p>Arjun tried to impress Ananya's friends by ordering the spiciest dish on a Goan menu — and spent the next ten minutes crying into a coconut. Ananya still brings it up at every family dinner.</p>
+      </div>
+    </article>
+
+    <article class="tl-item reveal-on-scroll">
+      <div class="tl-card featured">
+        <span class="tl-icon">💍</span>
+        <p class="tl-date">October 2025 · Udaipur Lakefront</p>
+        <h3>The Proposal</h3>
+        <p>Under a sky lit gold by the setting sun over Lake Pichola, Arjun got down on one knee — and promptly dropped the ring into a decorative flowerpot. Ananya said yes before he even found it.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= EVENTS ================= -->
+<section id="events" class="section events-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">The Celebrations</p>
+    <h2>Wedding Events</h2>
+    <p class="section-sub">Six days of joy, colour and ritual — we'd be honoured to have you at each one.</p>
+  </header>
+
+  <div class="events-grid">
+
+    <article class="event-card reveal-on-scroll" style="--accent:#C8A24A">
+      <div class="event-arch"><span class="event-emoji">💍</span></div>
+      <p class="event-eyebrow">Day One</p>
+      <h3>Engagement</h3>
+      <ul class="event-meta">
+        <li><svg viewBox="0 0 24 24"><use href="#i-cal"/></svg> 10th December 2026</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 6:00 PM onwards</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> The Taj Terraces, Udaipur</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-dress"/></svg> Pastel Elegance</li>
+      </ul>
+      <a class="btn btn-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Taj+Terraces+Udaipur">Get Directions</a>
+    </article>
+
+    <article class="event-card reveal-on-scroll" style="--accent:#E3B23C">
+      <div class="event-arch"><span class="event-emoji">🌼</span></div>
+      <p class="event-eyebrow">Day Two</p>
+      <h3>Haldi</h3>
+      <ul class="event-meta">
+        <li><svg viewBox="0 0 24 24"><use href="#i-cal"/></svg> 11th December 2026</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 10:00 AM onwards</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> Sharma Residence Lawns</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-dress"/></svg> Yellow & Marigold Hues</li>
+      </ul>
+      <a class="btn btn-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan">Get Directions</a>
+    </article>
+
+    <article class="event-card reveal-on-scroll" style="--accent:#7A8F3E">
+      <div class="event-arch"><span class="event-emoji">🌿</span></div>
+      <p class="event-eyebrow">Day Two</p>
+      <h3>Mehendi</h3>
+      <ul class="event-meta">
+        <li><svg viewBox="0 0 24 24"><use href="#i-cal"/></svg> 11th December 2026</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 4:00 PM onwards</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> The Ivory Courtyard</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-dress"/></svg> Green & Gold</li>
+      </ul>
+      <a class="btn btn-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan">Get Directions</a>
+    </article>
+
+    <article class="event-card reveal-on-scroll" style="--accent:#B76E79">
+      <div class="event-arch"><span class="event-emoji">🎶</span></div>
+      <p class="event-eyebrow">Day Two</p>
+      <h3>Sangeet</h3>
+      <ul class="event-meta">
+        <li><svg viewBox="0 0 24 24"><use href="#i-cal"/></svg> 11th December 2026</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 8:00 PM onwards</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> Grand Ballroom, Hotel Leela</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-dress"/></svg> Shimmer & Sparkle</li>
+      </ul>
+      <a class="btn btn-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Leela+Udaipur">Get Directions</a>
+    </article>
+
+    <article class="event-card reveal-on-scroll featured-event" style="--accent:#8C1B34">
+      <div class="event-arch"><span class="event-emoji">🕉️</span></div>
+      <p class="event-eyebrow">Day Three · The Main Event</p>
+      <h3>Wedding</h3>
+      <ul class="event-meta">
+        <li><svg viewBox="0 0 24 24"><use href="#i-cal"/></svg> 12th December 2026</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 7:00 PM · Phera Muhurat</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> Royal Mandap, Fairmont Gardens</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-dress"/></svg> Traditional Red & Gold</li>
+      </ul>
+      <a class="btn btn-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fairmont+Udaipur">Get Directions</a>
+    </article>
+
+    <article class="event-card reveal-on-scroll" style="--accent:#2B1810">
+      <div class="event-arch"><span class="event-emoji">🥂</span></div>
+      <p class="event-eyebrow">Day Four</p>
+      <h3>Reception</h3>
+      <ul class="event-meta">
+        <li><svg viewBox="0 0 24 24"><use href="#i-cal"/></svg> 13th December 2026</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 8:00 PM onwards</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> Crystal Hall, Fairmont</li>
+        <li><svg viewBox="0 0 24 24"><use href="#i-dress"/></svg> Black Tie / Indo-Western</li>
+      </ul>
+      <a class="btn btn-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fairmont+Udaipur">Get Directions</a>
+    </article>
+
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="section gallery-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">Moments</p>
+    <h2>Gallery</h2>
+    <p class="section-sub">A few frames from our journey so far. Tap any photo to take a closer look.</p>
+  </header>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <!-- Populated with placeholder tiles; JS renders lazy-loaded figures -->
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <div class="lb-stage">
+    <div class="lb-frame" id="lbFrame"></div>
+    <p class="lb-caption" id="lbCaption"></p>
+  </div>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
+</div>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= FAMILY ================= -->
+<section id="family" class="section family-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">With Love</p>
+    <h2>Our Families</h2>
+    <p class="section-sub">United not just by a wedding, but by love, respect and years of blessings.</p>
+  </header>
+
+  <div class="family-grid">
+    <div class="family-side reveal-on-scroll">
+      <div class="family-heading">
+        <span class="family-crest">A</span>
+        <h3>Bride's Family</h3>
+      </div>
+      <ul class="family-list">
+        <li><strong>Mr. Rajesh Sharma</strong><span>Father of the Bride</span></li>
+        <li><strong>Mrs. Meena Sharma</strong><span>Mother of the Bride</span></li>
+        <li><strong>Diya Sharma</strong><span>Sister of the Bride</span></li>
+      </ul>
+    </div>
+
+    <div class="family-divider" aria-hidden="true">
+      <span>&amp;</span>
+    </div>
+
+    <div class="family-side reveal-on-scroll">
+      <div class="family-heading">
+        <span class="family-crest">P</span>
+        <h3>Groom's Family</h3>
+      </div>
+      <ul class="family-list">
+        <li><strong>Mr. Vikram Patel</strong><span>Father of the Groom</span></li>
+        <li><strong>Mrs. Sunita Patel</strong><span>Mother of the Groom</span></li>
+        <li><strong>Rohan Patel</strong><span>Brother of the Groom</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= VENUE ================= -->
+<section id="venue" class="section venue-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">Find Us</p>
+    <h2>The Venue</h2>
+    <p class="section-sub">All main ceremonies take place across the beautiful lake city of Udaipur, Rajasthan.</p>
+  </header>
+
+  <div class="venue-grid reveal-on-scroll">
+    <div class="venue-map">
+      <iframe
+        src="https://www.google.com/maps?q=Udaipur,Rajasthan,India&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Map to wedding venue in Udaipur"
+        allowfullscreen></iframe>
+    </div>
+
+    <div class="venue-details">
+      <h3>Fairmont Gardens</h3>
+      <p class="venue-address">Hospitality Circle, Udaipur, Rajasthan 313001, India</p>
+      <a class="btn btn-primary btn-small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fairmont+Udaipur">Get Directions</a>
+
+      <div class="weather-widget" id="weatherWidget">
+        <p class="weather-heading">Udaipur Weather</p>
+        <div class="weather-body" id="weatherBody">
+          <span class="weather-loading">Fetching live weather…</span>
+        </div>
+        <p class="weather-note">Decembers in Udaipur are pleasantly cool — expect 12°C–25°C, perfect for an evening under the stars.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= RSVP ================= -->
+<section id="rsvp" class="section rsvp-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">Kindly Respond</p>
+    <h2>RSVP</h2>
+    <p class="section-sub">Please let us know if you'll be joining us — it wouldn't be the same without you.</p>
+  </header>
+
+  <form id="rsvpForm" class="rsvp-form reveal-on-scroll" novalidate>
+    <div class="form-row">
+      <label for="guestName">Full Name <span aria-hidden="true">*</span></label>
+      <input type="text" id="guestName" name="guestName" placeholder="e.g. Priya Mehta" required autocomplete="name">
+    </div>
+
+    <div class="form-row">
+      <label for="guestPhone">Phone Number <span aria-hidden="true">*</span></label>
+      <input type="tel" id="guestPhone" name="guestPhone" placeholder="e.g. +91 98765 43210" required autocomplete="tel">
+    </div>
+
+    <div class="form-row-split">
+      <div class="form-row">
+        <label for="guestCount">Number of Guests</label>
+        <select id="guestCount" name="guestCount">
+          <option value="1">Just me</option>
+          <option value="2">2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+          <option value="5+">5+ Guests</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="foodPref">Food Preference</label>
+        <select id="foodPref" name="foodPref">
+          <option value="veg">Vegetarian</option>
+          <option value="non-veg">Non-Vegetarian</option>
+          <option value="vegan">Vegan</option>
+          <option value="jain">Jain</option>
+        </select>
+      </div>
+    </div>
+
+    <fieldset class="form-row attend-fieldset">
+      <legend>Will you attend?</legend>
+      <div class="attend-toggle">
+        <label class="radio-pill">
+          <input type="radio" name="willAttend" value="yes" checked>
+          <span>Joyfully Accept 💛</span>
+        </label>
+        <label class="radio-pill">
+          <input type="radio" name="willAttend" value="no">
+          <span>Regretfully Decline</span>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="form-row">
+      <label for="guestMessage">Message for the Couple</label>
+      <textarea id="guestMessage" name="guestMessage" rows="3" placeholder="Leave your wishes, blessings or a favourite memory…"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-full" id="rsvpSubmit">
+      <span class="btn-text">Send RSVP</span>
+      <span class="btn-spinner" hidden></span>
+    </button>
+
+    <p class="form-success" id="rsvpSuccess" role="status" hidden>💌 Thank you! Your RSVP has been received with love.</p>
+  </form>
+</section>
+
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 200 24"><use href="#paisley-divider"/></svg></div>
+
+<!-- ================= BLESSINGS ================= -->
+<section id="blessings" class="section blessings-section">
+  <header class="section-head reveal-on-scroll">
+    <p class="eyebrow">Words From The Heart</p>
+    <h2>Blessings &amp; Wishes</h2>
+    <p class="section-sub">Leave a note for Ananya &amp; Arjun — every message means the world to them.</p>
+  </header>
+
+  <form id="wishForm" class="wish-form reveal-on-scroll">
+    <input type="text" id="wishName" placeholder="Your name" required>
+    <textarea id="wishText" rows="2" placeholder="Write your blessing…" required></textarea>
+    <button type="submit" class="btn btn-primary btn-small">Post Blessing</button>
+  </form>
+
+  <div class="wishes-grid" id="wishesGrid"></div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-monogram">A &amp; A</div>
+  <p class="footer-thanks">With hearts full of gratitude,<br>thank you for being part of our story.</p>
+
+  <div class="footer-socials">
+    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    </a>
+    <a href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.7.44 3.35 1.28 4.8L2 22l5.42-1.42a9.9 9.9 0 004.62 1.17h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2z"/></svg>
+    </a>
+    <a href="tel:+919999999999" aria-label="Phone">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.3 0 .7-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.5"/></svg>
+    </a>
+  </div>
+
+  <p class="footer-copy">© 2026 Ananya &amp; Arjun. Crafted with love for our forever.</p>
+</footer>
+
+<!-- ============ Reusable inline SVG icon defs ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="i-cal" d="M7 2v3M17 2v3M3.5 9h17M5 5h14a1.5 1.5 0 011.5 1.5V19a1.5 1.5 0 01-1.5 1.5H5A1.5 1.5 0 013.5 19V6.5A1.5 1.5 0 015 5z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path id="i-clock" d="M12 7v5l3.5 2M21 12a9 9 0 11-18 0 9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path id="i-pin" d="M12 22s7-7.4 7-12.6A7 7 0 105 9.4C5 14.6 12 22 12 22z M12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path id="i-dress" d="M9 3h6l1 4-4 3-4-3 1-4zM8 10l-4 10h16l-4-10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    <path id="paisley-divider" d="M0 12h70 M170 12h30 M100 12a15 15 0 100-.001 M85 12c0-8 15-8 15 0s15 8 15 0" fill="none" stroke="currentColor" stroke-width="1"/>
+  </defs>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>
